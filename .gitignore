@@ -1,0 +1,28 @@
+.gradle/
+.gradle-local/
+build/
+.vscode/
+*.log
+*.lock
+.env
+application-local.properties
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Local database and data files
+*.sqlite3
+*.db
+media/
+
+# Generated static assets
+staticfiles/
+
+# Local upload/data artifacts
+uploads/
+data/
+
+# OS / editor junk
+.DS_Store
+Thumbs.db
